@@ -1,10 +1,10 @@
 import { Compte, Transaction, Carte, User } from '@/types'
 
 export const mockUser: User = {
-  id: '4978362510',
-  nom: 'Christian',
-  prenom: 'Durand',
-  email: 'coeurtimide666@gmail.com',
+  id: '7823641095',
+  nom: 'Tesselli',
+  prenom: 'Marie',
+  email: 'marietisselli8@gmail.com',
 }
 
 export const mockComptes: Compte[] = [
@@ -12,7 +12,7 @@ export const mockComptes: Compte[] = [
     id: 'c1',
     libelle: 'Compte Courant',
     iban: 'FR76 3000 4028 3798 7654 3210 943',
-    solde: 950463.53,
+    solde: 300000.00,
     type: 'courant',
   },
   {
@@ -47,9 +47,9 @@ export const mockTransactions: Transaction[] = [
 export const mockCartes: Carte[] = [
   {
     id: 'k1',
-    titulaire: 'DURAND CHRISTIAN',
-    numero: '4978 **** **** 3821',
-    expiration: '09/27',
+    titulaire: 'MME MARIE TESSELLI',
+    numero: '4970 0000 0000 0000',
+    expiration: '11/08',
     type: 'visa',
     statut: 'active',
     plafond: 2000,
@@ -57,8 +57,8 @@ export const mockCartes: Carte[] = [
   },
   {
     id: 'k2',
-    titulaire: 'DURAND CHRISTIAN',
-    numero: '5412 **** **** 7734',
+    titulaire: 'MME MARIE TESSELLI',
+    numero: '4970 0000 0000 0001',
     expiration: '03/26',
     type: 'mastercard',
     statut: 'active',

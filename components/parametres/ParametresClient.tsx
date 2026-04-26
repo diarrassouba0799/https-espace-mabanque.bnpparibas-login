@@ -1,4 +1,6 @@
 'use client'
+import { useLangueStore } from '@/store/useLangueStore'
+import { t } from '@/lib/i18n'
 import { useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import {
@@ -10,14 +12,15 @@ import Input from '@/components/ui/Input'
 import Button from '@/components/ui/Button'
 
 export default function ParametresClient() {
+  const { langue } = useLangueStore()
   const router = useRouter()
   const { user, avatar, logout, setAvatar, updateUser } = useAuthStore()
   const fileRef = useRef<HTMLInputElement>(null)
 
-  const [prenom, setPrenom] = useState(user?.prenom || '')
-  const [nom, setNom] = useState(user?.nom || '')
-  const [email, setEmail] = useState(user?.email || '')
-  const [telephone, setTelephone] = useState('+33 6 12 34 56 78')
+const [prenom, setPrenom] = useState(user?.prenom || 'Marie')
+const [nom, setNom] = useState(user?.nom || 'Tesselli')
+const [email, setEmail] = useState(user?.email || 'marietisselli8@gmail.com')
+const [telephone, setTelephone] = useState('+33 7 56 80 89 27')
   const [saved, setSaved] = useState(false)
 
   const [notifVirement, setNotifVirement] = useState(true)

@@ -60,7 +60,7 @@ function PanneauDroit() {
     <div
       className="hidden lg:flex flex-col justify-between p-12 text-white relative overflow-hidden"
       style={{
-        background: 'linear-gradient(135deg, #003189 0%, #0050c8 50%, #1a6fd4 100%)',
+        background: 'linear-gradient(135deg, #009C6D  0%, #009C6D  50%, #009C6D  100%)',
       }}
     >
       {/* Cercles décoratifs */}
@@ -71,8 +71,8 @@ function PanneauDroit() {
 
       <div className="relative z-10">
         <h2 className="text-3xl font-bold leading-tight mb-3">
-          La Banque Postale,{' '}
-          <span style={{ color: '#7dd3fc' }}>citoyenne</span>
+          BNP PARIBAS ,{' '}
+          <span style={{ color: '#7dd3fc' }}>La banque d'un monde qui change</span>
         </h2>
         <p className="text-blue-100 text-sm leading-relaxed max-w-xs">
           Parce que nous croyons qu'une banque doit agir pour la
@@ -170,16 +170,16 @@ export default function LoginPage() {
       {/* Header logo */}
       <div className="mb-8">
         <div className="flex items-center gap-2 mb-1">
-        <p className='w-15 h-11'><img src="https://upload.wikimedia.org/wikipedia/fr/thumb/d/d4/Logo_La_Banque_postale_2022.svg/1280px-Logo_La_Banque_postale_2022.svg.png" alt="" /></p>
+        <p className='w-15 h-11'><img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/BNP_Paribas.png" alt="" /></p>
           <span className="font-bold text-gray-900 text-lg tracking-tight">
-            LA BANQUE POSTALE
+            BNP PARIBAS
           </span>
         </div>
       </div>
       {children}
       {/* Footer */}
       <p className="text-xs text-gray-400 mt-8 text-center lg:text-left">
-        La Banque Postale · SA a Directoire et Conseil de Surveillance
+        BNP paribas · SA a Directoire et Conseil de Surveillance
       </p>
     </div>
   )
@@ -225,7 +225,7 @@ export default function LoginPage() {
               type="submit"
               disabled={code2fa.length !== 6 || loading}
               className="w-full text-white font-semibold py-3 rounded-lg transition-colors disabled:opacity-50"
-              style={{ background: '#003189' }}
+              style={{ background: '#009C6D' }}
             >
               {loading ? 'Verification...' : 'Valider'}
             </button>
@@ -288,7 +288,7 @@ export default function LoginPage() {
             onClick={handlePassword}
             disabled={password.length !== 6 || loading}
             className="w-full mt-4 text-white font-semibold py-3 rounded-lg transition-colors disabled:opacity-50"
-            style={{ background: '#003189' }}
+            style={{ background: '#009C6D' }}
           >
             {loading ? 'Connexion...' : 'Se connecter'}
           </button>
@@ -297,7 +297,7 @@ export default function LoginPage() {
             type="button"
             onClick={() => { setEtape('identifiant'); setPassword(''); setError('') }}
             className="w-full text-sm text-center mt-3"
-            style={{ color: '#003189' }}
+            style={{ color: '#00318' }}
           >
             Mot de passe oublie ?
           </button>
@@ -366,7 +366,7 @@ export default function LoginPage() {
             type="submit"
             disabled={identifiant.length !== 10}
             className="w-full text-white font-semibold py-3 rounded-lg transition-all disabled:opacity-50 disabled:cursor-not-allowed"
-            style={{ background: '#003189' }}
+            style={{ background: '#009C6D' }}
           >
             Continuer
           </button>
